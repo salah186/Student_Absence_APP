@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "369689714810",
+    "project_id": "studentabsencesystem",
+    "storage_bucket": "studentabsencesystem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369689714810:android:bf6fa7841ce92a7c781bc3",
+        "android_client_info": {
+          "package_name": "com.example.youtubeguide"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtoHIB8eSPb3EKMLgIEVMXRyYmMgvAryQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

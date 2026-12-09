@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="lightBlue">#6877F4</color>
+    <color name="purple">#BA02BA</color>
+    <color name="lightGreen">#095700</color>
+    <color name="LightBlue">#D6EAF8</color>
+    <color name="LightBlueAlt">#BBDEFB</color>
+    <color name="darkNavy">#1A5276</color>
+    <color name="darkGray">#333333</color>
+    <color name="Blue">#2980B9</color>
+    <color name="SoftCoral">#E63946</color>
+</resources>
